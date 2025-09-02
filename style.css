@@ -1,0 +1,14 @@
+body{
+background-color: rgb(158, 182, 119);
+color: rgb(9, 9, 28);
+text-align: center;
+}
+
+ul, h3{
+    text-align: justify;
+}
+
+p{
+    width: 500px;
+    margin: 0 auto;
+}
